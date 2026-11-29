@@ -1,6 +1,6 @@
 # Spatial coherence in glioblastoma: a reproduction and an extension to IDH-mutant glioma
 
-**BME 6120, Project 4 (Agentic AI workshop)** · Anthony [LAST NAME, NetID] and Mitaya La Pierre (mbl234) · December 2026
+**BME 6120, Project 4 (Agentic AI workshop)** · Anthony Lazaro Manliguez (amm675) and Mitaya La Pierre (mbl234) · December 2026
 **Paper:** Greenwald AC, Galili Darnell N, Hoefflin R, et al. *Integrative spatial analysis reveals a multi-layered organization of glioblastoma.* Cell 187(10):2485–2501, 2024.
 **Code and data:** [GitHub repository](https://github.com/amm675-source/6120agenticai) · all figures are on page 5.
 
