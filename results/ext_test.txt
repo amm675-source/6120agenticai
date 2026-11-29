@@ -1,0 +1,2 @@
+GBM median 0.357 (n=13); IDH-mutant median 0.169 (n=6); Mann-Whitney U=68.0, two-sided p=0.00921
+Mean agreement of own labels with authors' labels (GBM): 0.758

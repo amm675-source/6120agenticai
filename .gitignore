@@ -1,0 +1,7 @@
+data/
+*.zip
+*.tar.gz
+*.h5
+*.rds
+.ipynb_checkpoints/
+__pycache__/

@@ -1,0 +1,2 @@
+without ['MES.Hyp']: GBM median 0.283, IDH-mutant median 0.171, U=66.0, p=0.0167
+without ['MES.Hyp', 'Neuron', 'Oligo', 'Reactive.Ast', 'Prolif.Metab']: GBM median 0.297, IDH-mutant median 0.153, U=67.0, p=0.0125
