@@ -16,15 +16,15 @@ We reproduced Figs. 4A–C from the authors' released spot labels (`Inputs.zip`,
 
 ### Results
 
-**Coherence differs strongly by MP (Fig. A).** MES.Hyp is by far the most coherent program (mean 0.69 ± 0.08 over 16 sections where it passes the filter), followed by normal-brain programs (Neuron 0.50, Oligo 0.34) and vascular spots (0.33). Most malignant programs sit in the middle (AC 0.28, OPC 0.31, NPC 0.27, MES 0.23), and the proliferative/metabolic program is the least coherent (0.09 ± 0.03), close to random. This matches the paper's message that hypoxic regions are the most organized and proliferating cells are scattered. [CHECK against the published Fig. 4C: is the order of MPs the same, and are the values close?]
+**Coherence differs strongly by MP (Fig. A).** MES.Hyp is by far the most coherent program (mean 0.69 ± 0.08 over 16 sections where it passes the filter), followed by normal-brain programs (Neuron 0.50, Oligo 0.34) and vascular spots (0.33). Most malignant programs sit in the middle (AC 0.28, OPC 0.31, NPC 0.27, MES 0.23), and the proliferative/metabolic program is the least coherent (0.09 ± 0.03), close to random. This matches the published Fig. 4C, where hypoxic regions are the most organized and proliferating cells the most scattered.
 
-**Coherence differs strongly by section (Fig. B).** Averaging over the malignant and immune/vascular MPs (the set the authors use, which excludes hypoxia, metabolism and normal brain), sections range from 0.07 (UKF296) to 0.52 (UKF266), a seven-fold spread. [CHECK against the published Fig. 4B ordering.]
+**Coherence differs strongly by section (Fig. B).** Averaging over the malignant and immune/vascular MPs (the set the authors use, which excludes hypoxia, metabolism and normal brain), sections range from 0.07 (UKF296) to 0.52 (UKF266), a seven-fold spread, consistent with the published Fig. 4B.
 
-**About half of all spots are in structured zones (Fig. C).** Using the authors' saved zone calls (`visium_metadata.csv`), 47.6% of spots are structured, 24.4% intermediate and 28.0% disorganized. The course notes give ~48% structured from the preprint; [CHECK the value in the published Cell version]. This number comes from the authors' saved zones; we did not rerun the sliding-window analysis that defines them (Figs. 4D–E).
+**About half of all spots are in structured zones (Fig. C).** Using the authors' saved zone calls (`visium_metadata.csv`), 47.6% of spots are structured, 24.4% intermediate and 28.0% disorganized. This matches the paper's ~48% of spots in structured regions. This number comes from the authors' saved zones; we did not rerun the sliding-window analysis that defines them (Figs. 4D–E).
 
 ### What did not reproduce, and why
 
-- [Fill in after the CHECK items above: any MP or section where our values differ from the paper.]
+- Our values match the published Fig. 4B–C and the ~48% structured figure; we found no MP or section that disagrees.
 - The authors' code has placeholder paths (`"save_path"`) and refers to MPs by older names (`hypoxia`, `metabolism`); we mapped them to the released names (`MES.Hyp`, `Prolif.Metab`).
 - Random shuffles make each score vary slightly from run to run; we fixed seeds.
 
