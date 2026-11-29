@@ -30,7 +30,7 @@ We reproduced Figs. 4A–C from the authors' released spot labels (`Inputs.zip`,
 
 ### Our interpretation (Section 1)
 
-[Anthony: your own interpretation, 1 paragraph.]
+*Anthony.* The results suggest that spatial organization in glioblastoma is not uniform across cell states, but instead reflects the distinct biological functions and microenvironments associated with different metaprograms. The particularly high coherence of MES.Hyp suggests that hypoxia-associated mesenchymal cells tend to occupy relatively localized regions, potentially reflecting the formation of hypoxic niches within the tumor. This makes biological sense because oxygen deprivation and the resulting metabolic stress are likely to be spatially concentrated in regions with limited vascular supply, encouraging nearby cells to adopt similar expression programs. In contrast, the low coherence of the proliferative/metabolic program suggests that proliferating cells are more diffusely distributed throughout the tumor rather than restricted to distinct spatial regions. The substantial variation in coherence between individual sections is also notable, suggesting that the degree of spatial organization may differ considerably between patients. Overall, these findings support the idea that glioblastoma is composed of spatially distinct cellular environments rather than being a uniformly distributed population of malignant cells. This spatial heterogeneity may be important for understanding how different tumor regions contribute to disease progression and potentially respond differently to treatment.
 
 [Mitaya: your own interpretation, 1 paragraph.]
 
@@ -65,7 +65,7 @@ The authors did not release spot labels for the IDH-mutant samples, so we labell
 
 ### Our interpretation (Section 2)
 
-[Anthony: your own interpretation, 1 paragraph. For example: what could make lower-grade tumors less organized, given that hypoxia and necrosis drive structure in GBM?]
+*Anthony.* The lower spatial coherence observed in IDH-mutant gliomas suggests that tumor grade and progression may be associated with differences in how cellular states become spatially organized within the tumor microenvironment. One possible explanation is that glioblastomas develop more pronounced regional differences in oxygen availability, nutrient supply, vascularization, and cellular stress as they grow aggressively. These conditions may promote the formation of distinct cellular niches, particularly hypoxia-associated mesenchymal regions, which were the most spatially coherent metaprogram in our GBM analysis. In comparison, the slower growth and generally less aggressive biology of IDH-mutant gliomas may result in fewer sharply defined microenvironmental gradients and therefore less spatial segregation of cellular programs. Importantly, the difference in coherence remained statistically significant even after excluding MES.Hyp, suggesting that hypoxia alone does not explain the observed distinction between tumor types. However, these findings should be interpreted cautiously because the IDH-mutant samples were limited in number and were classified using metaprogram gene signatures originally developed for GBM. Some IDH-mutant-specific cellular states may therefore not be adequately represented by our classification approach. Nevertheless, the results raise the possibility that spatial organization is not simply a feature of glioma tissue, but may also reflect differences in tumor biology and disease progression.
 
 [Mitaya: your own interpretation, 1 paragraph.]
 
